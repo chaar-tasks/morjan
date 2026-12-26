@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شركة المرجان لتصدير الحاصلات الزراعية | Al Marjan Agricultural Produce Export</title>
+  <meta name="description" content="شركة المرجان لتصدير الحاصلات الزراعية — نوفر أجود أنواع الفواكه والخضروات الطازجة وفق معايير الجودة والتعبئة والتصدير للأسواق المحلية والعالمية." />
+  <meta property="og:title" content="شركة المرجان لتصدير الحاصلات الزراعية | Al Marjan Export" />
+  <meta property="og:description" content="من خيرات الأرض إلى أسواق العالم — كتالوج تجاري فاخر للحاصلات الزراعية الطازجة لقطاع الأعمال B2B." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero-produce.jpg" />
+  <meta name="theme-color" content="#123D2B" />
+
+  <link rel="icon" type="image/png" href="assets/logo-mark.png" />
+
+  <!-- Google Fonts: Cairo (Arabic) & Manrope (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/refinements.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       HEADER & STICKY NAVIGATION
+       ══════════════════════════════════════════════════════ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" aria-label="Al Marjan For Agricultural Produce Export">
+        <img src="assets/logo-almarjan.png" alt="شركة المرجان لتصدير الحاصلات الزراعية" class="brand-logo-full" />
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-i18n="nav.home">الرئيسية</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">من نحن</a>
+        <a href="#products" class="nav-link" data-i18n="nav.products">منتجاتنا</a>
+        <a href="#quality" class="nav-link" data-i18n="nav.quality">الجودة والتصدير</a>
+        <a href="#markets" class="nav-link" data-i18n="nav.markets">الأسواق</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-switcher" id="langSwitcher" aria-label="Switch language">
+          <i data-lucide="globe" style="width:15px;height:15px;"></i>
+          <span data-i18n="nav.langSwitch">EN</span>
+        </button>
+
+        <a href="#contact" class="btn btn-gold header-cta">
+          <span data-i18n="nav.inquire">طلب استفسار</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <i data-lucide="menu" style="width:22px;height:22px;"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+    <aside class="mobile-menu-panel" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+      <div>
+        <div class="mobile-menu-head">
+          <span class="mobile-logo-badge">
+            <img src="assets/logo-almarjan.png" alt="Al Marjan Export" />
+          </span>
+          <button type="button" class="mobile-close" id="mobileMenuClose" aria-label="Close menu">
+            <i data-lucide="x" style="width:20px;height:20px;"></i>
+          </button>
+        </div>
+
+        <nav class="mobile-nav-list">
+          <a href="#home" class="mobile-nav-link" data-close-menu><span data-i18n="nav.home">الرئيسية</span><i data-lucide="arrow-up-left" style="width:18px;height:18px;"></i></a>
+          <a href="#about" class="mobile-nav-link" data-close-menu><span data-i18n="nav.about">من نحن</span><i data-lucide="arrow-up-left" style="width:18px;height:18px;"></i></a>
+          <a href="#products" class="mobile-nav-link" data-close-menu><span data-i18n="nav.products">منتجاتنا</span><i data-lucide="arrow-up-left" style="width:18px;height:18px;"></i></a>
+          <a href="#quality" class="mobile-nav-link" data-close-menu><span data-i18n="nav.quality">الجودة والتصدير</span><i data-lucide="arrow-up-left" style="width:18px;height:18px;"></i></a>
+          <a href="#markets" class="mobile-nav-link" data-close-menu><span data-i18n="nav.markets">الأسواق</span><i data-lucide="arrow-up-left" style="width:18px;height:18px;"></i></a>
+          <a href="#contact" class="mobile-nav-link" data-close-menu><span data-i18n="nav.contact">تواصل معنا</span><i data-lucide="arrow-up-left" style="width:18px;height:18px;"></i></a>
+        </nav>
+      </div>
+
+      <div class="mobile-menu-footer">
+        <button type="button" class="btn btn-outline-light" id="mobileLangSwitcher">
+          <i data-lucide="globe"></i>
+          <span data-i18n="nav.langSwitch">EN</span>
+        </button>
+        <a href="#contact" class="btn btn-gold" data-close-menu>
+          <span data-i18n="nav.inquire">طلب استفسار</span>
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- ══════════════════════════════════════════════════════
+         HERO SECTION — CINEMATIC FIRST IMPRESSION
+         ══════════════════════════════════════════════════════ -->
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img src="assets/images/hero-produce.jpg" alt="Fresh fruits and vegetables arranged for export" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-decor" aria-hidden="true">
+        <div class="hero-ring hero-ring-1"></div>
+        <div class="hero-ring hero-ring-2"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+<h1 class="hero-title">
+            <span class="line-wrap"><span class="hero-line" data-i18n="hero.titleLine1">من خيرات الأرض...</span></span>
+            <span class="line-wrap"><span class="hero-line line-accent" data-i18n="hero.titleLine2">إلى أسواق العالم.</span></span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            نقدم أجود أنواع الحاصلات الزراعية من الفواكه والخضروات الطازجة، وفق أعلى معايير الجودة والتعبئة والتصدير إلى الأسواق المحلية والعالمية.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-gold">
+              <span data-i18n="hero.ctaPrimary">اكتشف منتجاتنا</span>
+              <i data-lucide="arrow-left" class="arrow-icon" data-dir-arrow></i>
+            </a>
+            <a href="#about" class="btn btn-outline-light">
+              <span data-i18n="hero.ctaSecondary">تعرّف على الشركة</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-bottom-bar">
+          <div class="hero-meta-tags">
+            <span class="hero-meta-item"><span class="hero-meta-dot"></span><span data-i18n="catalog.filters.fruits">الفواكه</span></span>
+            <span class="hero-meta-item"><span class="hero-meta-dot"></span><span data-i18n="catalog.filters.vegetables">الخضروات</span></span>
+            <span class="hero-meta-item"><span class="hero-meta-dot"></span><span data-i18n="catalog.filters.seasonal">المنتجات الموسمية</span></span>
+          </div>
+
+          <a href="#highlights" class="scroll-indicator" aria-label="Scroll down">
+            <span data-i18n="hero.scroll">تصفح المزيد</span>
+            <span class="scroll-line"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         HIGHLIGHTS BAR (Qualitative Pillars)
+         ══════════════════════════════════════════════════════ -->
+    <section class="highlights-section" id="highlights">
+      <div class="container" style="padding-inline: 0;">
+        <div class="highlights-grid" id="highlightsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         ABOUT US — SPLIT EDITORIAL LAYOUT
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section-cream" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-main">
+            <img src="assets/images/about-harvest.jpg" alt="Fresh agricultural fields and harvest" loading="lazy" />
+          </div>
+          <div class="about-img-inset">
+            <img src="assets/images/packing-facility.jpg" alt="Sorting and packaging fresh produce" loading="lazy" />
+          </div>
+          <div class="about-float-card">
+            <div class="about-float-mark">
+              <img src="assets/logo-mark.png" alt="Al Marjan emblem" />
+            </div>
+            <div>
+              <div class="about-float-top" data-i18n="about.badgeTop">شركة المرجان</div>
+              <div class="about-float-bottom" data-i18n="about.badgeBottom">جودة واهتمام بكل تفصيلة</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy section-heading reveal">
+          <span class="eyebrow" data-i18n="about.label">من نحن / ABOUT OUR COMPANY</span>
+          <h2 class="section-title">
+            <span data-i18n="about.titleLine1">جودة تبدأ من الأرض...</span><br />
+            <span style="color: var(--color-gold);" data-i18n="about.titleLine2">وثقة تصل إلى العالم.</span>
+          </h2>
+          <p class="section-lead" data-i18n="about.description">
+            نحن شركة متخصصة في استيراد وتصدير الحاصلات الزراعية، نعمل على توفير الفواكه والخضروات الطازجة بجودة عالية، مع الاهتمام بكافة مراحل اختيار المنتجات وتجهيزها وتعبئتها لتلبية احتياجات الأسواق والعملاء.
+          </p>
+          <p class="section-lead" style="font-size: 0.98rem;" data-i18n="about.secondaryDesc">
+            في شركة المرجان، نؤمن بأن نجاح الشراكات التجارية طويلة الأمد يبدأ من الدقة في انتقاء المحاصيل والالتزام بمستويات عالية من العناية والوضوح في كل خطوة من خطوات التوريد.
+          </p>
+
+          <ul class="about-pillars" id="aboutPillars"></ul>
+
+          <a href="#contact" class="btn btn-primary">
+            <span data-i18n="about.cta">اكتشف المزيد عن شركتنا</span>
+            <i data-lucide="arrow-left" class="arrow-icon" data-dir-arrow></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         PRODUCT CATALOG — B2B SHOWCASE (NO CART)
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section-white" id="products">
+      <div class="container">
+        <div class="catalog-header-row">
+          <div class="section-header section-heading reveal">
+            <span class="eyebrow" data-i18n="catalog.label">منتجاتنا / OUR PRODUCTS</span>
+            <h2 class="section-title">
+              <span data-i18n="catalog.titleLine1">منتجات طبيعية...</span>
+              <span style="color: var(--color-gold);" data-i18n="catalog.titleLine2">بجودة تستحق الثقة.</span>
+            </h2>
+            <p class="section-lead" data-i18n="catalog.subtitle">
+              استعرض مجموعتنا المختارة من الفواكه والخضروات الطازجة المخصصة للمستوردين وتجار الجملة والموزعين.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" role="tablist" aria-label="Product Categories">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="catalog.filters.all">جميع المنتجات</button>
+            <button type="button" class="filter-btn" data-filter="fruits" data-i18n="catalog.filters.fruits">الفواكه</button>
+            <button type="button" class="filter-btn" data-filter="vegetables" data-i18n="catalog.filters.vegetables">الخضروات</button>
+            <button type="button" class="filter-btn" data-filter="seasonal" data-i18n="catalog.filters.seasonal">المنتجات الموسمية</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+        <div class="catalog-note reveal">
+          <i data-lucide="info"></i>
+          <span data-i18n="catalog.note">المواصفات وخيارات التعبئة والتوفر تخضع للموسم ومتطلبات العميل — تواصل معنا لمناقشة احتياجاتك التجارية.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         WHY CHOOSE US — FOUR ADVANTAGES
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section-cream-alt" id="why">
+      <div class="container">
+        <div class="section-header section-heading center reveal">
+          <span class="eyebrow" data-i18n="why.label">WHY CHOOSE US / لماذا المرجان</span>
+          <h2 class="section-title" data-i18n="why.title">شراكة تقوم على الجودة والالتزام.</h2>
+          <p class="section-lead" data-i18n="why.description">نعتني بنضارة المحاصيل وجودة تعبئتها لنكون شريكاً موثوقاً في التوريد.</p>
+        </div>
+
+        <div class="why-grid" id="whyGrid"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         QUALITY & PACKAGING — 5-STEP PROCESS TIMELINE
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section-white" id="quality">
+      <div class="container">
+        <div class="section-header section-heading reveal">
+          <span class="eyebrow" data-i18n="quality.label">الجودة والتصدير / QUALITY &amp; PACKAGING</span>
+          <h2 class="section-title">
+            <span data-i18n="quality.titleLine1">من الحصاد إلى التعبئة...</span><br />
+            <span style="color: var(--color-gold);" data-i18n="quality.titleLine2">كل تفصيلة تصنع الفرق.</span>
+          </h2>
+          <p class="section-lead" data-i18n="quality.subtitle">
+            نتبع تسلسلاً دقيقاً في تجهيز الحاصلات الزراعية يهدف إلى الحفاظ على سلامة المنتجات وجودتها ومناسبتها لمتطلبات الشحن والتوزيع التجاري.
+          </p>
+        </div>
+
+        <div class="quality-showcase">
+          <div class="quality-visual reveal">
+            <img src="assets/images/packing-facility.jpg" alt="Produce inspection, sorting and packaging" loading="lazy" />
+          </div>
+
+          <div class="quality-timeline" id="qualityTimeline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         GLOBAL MARKETS — INTERACTIVE WORLD MAP & VISION
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section-forest" id="markets">
+      <div class="container markets-layout">
+        <div class="section-heading reveal">
+          <span class="eyebrow" data-i18n="markets.label">الأسواق العالمية / GLOBAL MARKETS</span>
+          <h2 class="section-title">
+            <span data-i18n="markets.titleLine1">من مصادرنا الزراعية...</span><br />
+            <span style="color: var(--color-gold-light);" data-i18n="markets.titleLine2">إلى وجهات العالم.</span>
+          </h2>
+          <p class="section-lead" data-i18n="markets.description">
+            نلتزم بخدمة المستوردين والموزعين والشركات التجارية من خلال رؤية تصديرية مرنة تواكب متطلبات الأسواق الدولية وتضع جودة المنتج والالتزام بالمواعيد في مقدمة الأولويات.
+          </p>
+
+          <div class="markets-features" id="marketsFeatures"></div>
+        </div>
+
+        <div class="markets-visual-card reveal">
+          <!-- Minimal stylized global trade flow map (conceptual, no fake destination claims) -->
+          <svg class="world-map-svg" viewBox="0 0 800 380" role="img" aria-label="Conceptual global export visualization">
+            <g opacity="0.22" fill="#A5B99A">
+              <!-- Americas -->
+              <path d="M90,70 C130,50 200,60 220,95 C235,120 205,155 190,175 C170,195 160,210 175,230 C195,245 230,260 225,295 C215,325 190,348 175,355 C160,340 165,300 155,270 C145,245 140,220 148,195 C120,170 95,140 85,105 Z"/>
+              <!-- Europe -->
+              <path d="M355,62 C390,48 445,52 470,74 C480,92 465,112 435,118 C410,122 385,126 368,118 C348,108 340,82 355,62 Z"/>
+              <!-- Africa & Middle East -->
+              <path d="M368,136 C410,130 455,134 480,152 C495,168 488,200 472,226 C458,255 442,298 422,312 C402,296 396,260 384,230 C368,202 346,184 352,158 Z"/>
+              <!-- Asia -->
+              <path d="M475,65 C540,48 635,54 685,84 C708,108 692,152 650,176 C618,194 585,198 552,188 C525,180 495,168 482,148 C470,122 460,90 475,65 Z"/>
+              <!-- Oceania -->
+              <path d="M625,248 C662,240 698,254 705,282 C698,308 668,318 640,308 C618,298 610,268 625,248 Z"/>
+            </g>
+
+            <!-- Conceptual Animated Trade Arcs -->
+            <path class="map-route" d="M448,162 Q420,105 398,88" />
+            <path class="map-route" d="M448,162 Q335,115 205,135" />
+            <path class="map-route" d="M448,162 Q525,120 605,128" />
+            <path class="map-route" d="M448,162 Q560,210 660,275" />
+            <path class="map-route" d="M448,162 Q435,235 422,282" />
+
+            <!-- Origin hub glow -->
+            <circle cx="448" cy="162" r="14" class="map-hub-pulse" />
+            <circle cx="448" cy="162" r="6" fill="#C6A66B" />
+            <circle cx="448" cy="162" r="2.5" fill="#FFFFFF" />
+
+            <!-- Conceptual nodes -->
+            <circle cx="398" cy="88" r="4" fill="#E5ECE1" opacity="0.9" />
+            <circle cx="205" cy="135" r="4" fill="#E5ECE1" opacity="0.9" />
+            <circle cx="605" cy="128" r="4" fill="#E5ECE1" opacity="0.9" />
+            <circle cx="660" cy="275" r="4" fill="#E5ECE1" opacity="0.9" />
+            <circle cx="422" cy="282" r="4" fill="#E5ECE1" opacity="0.9" />
+          </svg>
+
+          <div class="markets-port-banner">
+            <img src="assets/images/export-logistics.jpg" alt="International shipping containers and export logistics" loading="lazy" />
+          </div>
+
+          <p class="markets-caption" data-i18n="markets.mapCaption">
+            تمثيل بصري لروابط التصدير الدولية — تُناقش الوجهات وخيارات الشحن مباشرةً مع فريقنا.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         GALLERY — FROM FARM TO MARKET (MASONRY + LIGHTBOX)
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section-cream" id="gallery">
+      <div class="container">
+        <div class="section-header section-heading center reveal">
+          <span class="eyebrow" data-i18n="gallery.label">معرض الصور / FROM FARM TO MARKET</span>
+          <h2 class="section-title" data-i18n="gallery.title">من المزرعة إلى السوق.</h2>
+          <p class="section-lead" data-i18n="gallery.subtitle">لمحات بصرية من عالم الحاصلات الزراعية الطازجة وعمليات الانتقاء والتجهيز والتصدير.</p>
+        </div>
+
+        <div class="gallery-grid reveal" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         CONTACT & B2B BUSINESS INQUIRIES
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section-cream-alt" id="contact">
+      <div class="container">
+        <div class="section-header section-heading reveal">
+          <span class="eyebrow" data-i18n="contact.label">تواصل معنا / BUSINESS INQUIRIES</span>
+          <h2 class="section-title" data-i18n="contact.title">
+            هل تبحث عن شريك موثوق لتوريد الحاصلات الزراعية؟
+          </h2>
+          <p class="section-lead" data-i18n="contact.description">
+            يسعدنا التواصل مع المستوردين والموزعين والشركات التجارية لمناقشة احتياجاتهم وتقديم الحلول المناسبة.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info-card reveal">
+            <h3 data-i18n="contact.infoTitle">بيانات التواصل</h3>
+
+            <div class="contact-list">
+              <div class="contact-row">
+                <div class="contact-row-icon"><i data-lucide="phone"></i></div>
+                <div>
+                  <div class="contact-row-label" data-i18n="contact.placeholders.phoneLabel">الهاتف</div>
+                  <div class="contact-row-val" dir="ltr" data-i18n="contact.placeholders.phoneVal">+00 000 000 0000 (يُضاف رقم الشركة)</div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row-icon"><i data-lucide="message-circle"></i></div>
+                <div>
+                  <div class="contact-row-label" data-i18n="contact.placeholders.whatsappLabel">واتساب الأعمال</div>
+                  <div class="contact-row-val" data-i18n="contact.placeholders.whatsappVal">متاح للاستفسارات التجارية المباشرة</div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row-icon"><i data-lucide="mail"></i></div>
+                <div>
+                  <div class="contact-row-label" data-i18n="contact.placeholders.emailLabel">البريد الإلكتروني</div>
+                  <div class="contact-row-val" dir="ltr" data-i18n="contact.placeholders.emailVal">info@almarjan-export.com (placeholder)</div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row-icon"><i data-lucide="map-pin"></i></div>
+                <div>
+                  <div class="contact-row-label" data-i18n="contact.placeholders.addressLabel">العنوان</div>
+                  <div class="contact-row-val" data-i18n="contact.placeholders.addressVal">عنوان المقر الرئيسي — يُحدث من قبل الشركة</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials" aria-label="Social Media">
+              <a href="#contact" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin" style="width:18px;height:18px;"></i></a>
+              <a href="#contact" class="social-link" aria-label="Instagram"><i data-lucide="instagram" style="width:18px;height:18px;"></i></a>
+              <a href="#contact" class="social-link" aria-label="Facebook"><i data-lucide="facebook" style="width:18px;height:18px;"></i></a>
+              <a href="https://wa.me/00000000000" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp"><i data-lucide="message-circle" style="width:18px;height:18px;"></i></a>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <form id="inquiryForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="fullName" data-i18n="contact.form.fullName">الاسم الكامل *</label>
+                  <input type="text" id="fullName" name="fullName" class="form-control" required data-i18n-ph="contact.form.fullNamePh" placeholder="أدخل اسمك الكامل" />
+                  <span class="field-error" data-i18n="contact.form.errRequired">يرجى تعبئة هذا الحقل المطلوب.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="companyName" data-i18n="contact.form.companyName">اسم الشركة *</label>
+                  <input type="text" id="companyName" name="companyName" class="form-control" required data-i18n-ph="contact.form.companyNamePh" placeholder="اسم الشركة أو المؤسسة التجارية" />
+                  <span class="field-error" data-i18n="contact.form.errRequired">يرجى تعبئة هذا الحقل المطلوب.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="email" data-i18n="contact.form.email">البريد الإلكتروني *</label>
+                  <input type="email" id="email" name="email" class="form-control" required data-i18n-ph="contact.form.emailPh" placeholder="name@company.com" dir="ltr" />
+                  <span class="field-error" data-i18n="contact.form.errEmail">يرجى إدخال بريد إلكتروني صحيح.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="phone" data-i18n="contact.form.phone">الهاتف / واتساب *</label>
+                  <input type="tel" id="phone" name="phone" class="form-control" required data-i18n-ph="contact.form.phonePh" placeholder="+20 ..." dir="ltr" />
+                  <span class="field-error" data-i18n="contact.form.errRequired">يرجى تعبئة هذا الحقل المطلوب.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="country" data-i18n="contact.form.country">الدولة *</label>
+                  <input type="text" id="country" name="country" class="form-control" required data-i18n-ph="contact.form.countryPh" placeholder="الدولة / السوق المستهدف" />
+                  <span class="field-error" data-i18n="contact.form.errRequired">يرجى تعبئة هذا الحقل المطلوب.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="productInterest" data-i18n="contact.form.product">المنتج المطلوب</label>
+                  <select id="productInterest" name="productInterest" class="form-control"></select>
+                </div>
+
+                <div class="form-group full">
+                  <label class="form-label" for="quantity" data-i18n="contact.form.quantity">الكمية التقديرية</label>
+                  <input type="text" id="quantity" name="quantity" class="form-control" data-i18n-ph="contact.form.quantityPh" placeholder="مثال: كمية مبدئية أو حاوية تجارية" />
+                </div>
+
+                <div class="form-group full">
+                  <label class="form-label" for="message" data-i18n="contact.form.message">الرسالة والتفاصيل *</label>
+                  <textarea id="message" name="message" class="form-control" required data-i18n-ph="contact.form.messagePh" placeholder="اكتب متطلباتك بخصوص الأصناف أو التعبئة أو موعد التوريد..."></textarea>
+                  <span class="field-error" data-i18n="contact.form.errRequired">يرجى تعبئة هذا الحقل المطلوب.</span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                  <span data-i18n="contact.form.submit">إرسال طلب استفسار</span>
+                  <i data-lucide="send" style="width:17px;height:17px;"></i>
+                </button>
+              </div>
+            </form>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              <h4 data-i18n="contact.form.successTitle">تم استلام طلب الاستفسار بنجاح</h4>
+              <p data-i18n="contact.form.successMsg">
+                شكراً لتواصلك مع شركة المرجان لتصدير الحاصلات الزراعية. تم تجهيز تفاصيل طلبك ويمكنك أيضاً إرسالها مباشرة عبر واتساب للتواصل السريع.
+              </p>
+              <a href="#" id="successWhatsappLink" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <i data-lucide="message-circle" style="width:17px;height:17px;"></i>
+                <span data-i18n="contact.form.successWhatsapp">إرسال التفاصيل عبر واتساب</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo-badge">
+            <img src="assets/logo-almarjan.png" alt="شركة المرجان لتصدير الحاصلات الزراعية" />
+          </div>
+          <p class="footer-about" data-i18n="footer.about">
+            شركة المرجان لتصدير الحاصلات الزراعية — نعمل على توفير الفواكه والخضروات الطازجة بجودة عالية واهتمام متكامل بمراحل الانتقاء والتجهيز والتعبئة.
+          </p>
+          <button type="button" class="footer-lang-btn" id="footerLangSwitcher">
+            <i data-lucide="globe" style="width:15px;height:15px;"></i>
+            <span data-i18n="nav.langSwitch">EN</span>
+          </button>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.quickLinksTitle">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="#home" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="#about" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="#products" data-i18n="nav.products">منتجاتنا</a></li>
+            <li><a href="#quality" data-i18n="nav.quality">الجودة والتصدير</a></li>
+            <li><a href="#markets" data-i18n="nav.markets">الأسواق</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.categoriesTitle">أقسام المنتجات</h4>
+          <ul class="footer-links">
+            <li><a href="#products" data-footer-filter="all" data-i18n="catalog.filters.all">جميع المنتجات</a></li>
+            <li><a href="#products" data-footer-filter="fruits" data-i18n="catalog.filters.fruits">الفواكه</a></li>
+            <li><a href="#products" data-footer-filter="vegetables" data-i18n="catalog.filters.vegetables">الخضروات</a></li>
+            <li><a href="#products" data-footer-filter="seasonal" data-i18n="catalog.filters.seasonal">المنتجات الموسمية</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.contactTitle">التواصل</h4>
+          <ul class="footer-links">
+            <li><span dir="ltr" data-i18n="contact.placeholders.phoneVal">+00 000 000 0000</span></li>
+            <li><span dir="ltr" data-i18n="contact.placeholders.emailVal">info@almarjan-export.com</span></li>
+            <li><span data-i18n="contact.placeholders.addressVal">عنوان المقر الرئيسي</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 شركة المرجان لتصدير الحاصلات الزراعية. جميع الحقوق محفوظة.</span>
+        <span data-i18n="footer.b2bNote">موقع تعريفي وكتالوج منتجات تجاري لقطاع الأعمال (B2B).</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
+       PRODUCT DETAILS MODAL
+       ══════════════════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="productModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close-btn" id="productModalClose" aria-label="Close">
+        <i data-lucide="x" style="width:20px;height:20px;"></i>
+      </button>
+
+      <div class="product-modal-grid">
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="" />
+        </div>
+
+        <div class="modal-info">
+          <div class="modal-badges" id="modalBadges"></div>
+          <div>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <div class="modal-subtitle" id="modalSubtitle"></div>
+          </div>
+          <p class="modal-desc" id="modalDesc"></p>
+
+          <div class="modal-specs" id="modalSpecs"></div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="modalInquireBtn">
+              <span data-i18n="modal.requestInfo">طلب معلومات أو عرض سعر</span>
+            </button>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark" id="modalWhatsappBtn">
+              <i data-lucide="message-circle" style="width:17px;height:17px;"></i>
+              <span data-i18n="modal.whatsappBtn">استفسار عبر واتساب</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       GALLERY LIGHTBOX
+       ══════════════════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <button type="button" class="modal-close-btn" id="lightboxClose" aria-label="Close" style="position:fixed;top:24px;inset-inline-end:24px;">
+      <i data-lucide="x" style="width:22px;height:22px;"></i>
+    </button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button (replace placeholder number with company WhatsApp) -->
+  <a href="https://wa.me/00000000000" target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="WhatsApp Business Inquiry">
+    <i data-lucide="message-circle"></i>
+  </a>
+
+  <!-- Libraries: Lucide Icons & GSAP ScrollTrigger -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Data & Application -->
+  <script src="js/data/translations.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
